@@ -137,7 +137,7 @@
     "langium": "~4.1.0",
     "vscode-languageclient": "~9.0.1",
     "vscode-languageserver": "~9.0.1",
-    "z3-solver": "^5.4.1"
+    "z3-solver": "^5.5.0"
   },
   "vsce": {
     "dependencies": false
