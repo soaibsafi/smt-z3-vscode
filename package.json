@@ -3,7 +3,7 @@
   "displayName": "SMT Z3",
   "description": "VS Code extension for SMT-LIB 2.7 scripts with Z3 solver integration via WebAssembly and Language Server support (diagnostics, sort checking, completion, hover, navigation, and formatting).",
   "icon": "images/logo.png",
-  "version": "5.4.101",
+  "version": "5.5.0",
   "publisher": "Soaibuzzaman",
   "engines": {
     "vscode": "^1.75.0"
@@ -126,18 +126,24 @@
     "@types/vscode": "^1.75.0",
     "@typescript-eslint/eslint-plugin": "^8.3.0",
     "@typescript-eslint/parser": "^8.3.0",
-    "@vscode/test-cli": "^0.0.12",
+    "@vscode/test-cli": "^0.0.16",
     "@vscode/test-electron": "^2.4.1",
     "esbuild": "~0.25.5",
     "eslint": "^9.9.1",
     "typescript": "^5.5.4"
   },
   "dependencies": {
-    "@se-buw/smt-language": "^0.1.0",
-    "langium": "~4.1.0",
+    "@se-buw/smt-language": "^0.2.0",
+    "langium": "~4.2.2",
     "vscode-languageclient": "~9.0.1",
     "vscode-languageserver": "~9.0.1",
     "z3-solver": "^5.5.0"
+  },
+  "overrides": {
+    "glob": "14.0.6",
+    "@vscode/test-cli": {
+      "minimatch": "11.0.12"
+    }
   },
   "vsce": {
     "dependencies": false
